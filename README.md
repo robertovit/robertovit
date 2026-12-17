@@ -1,23 +1,23 @@
 # Roope Pihlainen
 
-Diplomi-insinööri Tampereen yliopistosta. Pääaineeni oli Human-Technology Interaction ja sivuaineeni ohjelmistotuotanto. Teen käyttäjälähtöisiä sovelluksia, ja minua kiinnostavat erityisesti käyttäjätutkimus, UX-suunnittelu, datan visualisointi ja pelillistäminen. Diplomityöni oli strukturoitu kirjallisuuskatsaus liikuntasovellusten pelillistämiselementeistä.
+M.Sc. (Tech.) from Tampere University, majoring in Human-Technology Interaction with a minor in software engineering. I build user-centred apps with React and TypeScript, and I am especially interested in user research, UX design, data visualisation and gamification. My master's thesis was a structured literature review of gamification elements in exercise apps.
 
-*M.Sc. (Tech.) in Human-Technology Interaction, minor in software engineering. I build user-centred apps with React and TypeScript, with a focus on UX, data visualisation and gamification.*
+## Projects
 
-## Projektit
-
-| Projekti | Mitä | Tekniikka |
+| Project | What it is | Tech |
 | --- | --- | --- |
-| [**tyonhaku-dashboard**](https://github.com/robertovit/tyonhaku-dashboard) · [demo](https://robertovit.github.io/tyonhaku-dashboard/) | Pelillistetty työnhaun seuranta: tasot, saavutukset, tilastot ja kaaviot. Asennettava PWA, jolla ilmoituksen saa talteen Androidin jakovalikosta. | React, TypeScript, visx, Cloudflare Pages + D1 |
-| [**siivoushommat-demo**](https://github.com/robertovit/siivoushommat-demo) · [demo](https://robertovit.github.io/siivoushommat-demo/) | Porrassiivouksen työsuunnittelija, jonka tein omaan työhöni ja joka on päivittäisessä käytössä. Ehdottaa päivän reitin ja aikataulun kellotetun datan perusteella. | React, TypeScript, MapLibre, IndexedDB |
-| [**padel-clash**](https://github.com/robertovit/padel-clash) · [pelaa](https://robertovit.github.io/padel-clash/) | Taktisen korttipelin prototyyppi. Pelimoottori on erillään käyttöliittymästä, tasapaino on mitattu simulaatioilla, ja suunnittelupäätökset on kirjattu perusteluineen. | React, TypeScript, Vitest, Playwright |
+| [**tyonhaku-dashboard**](https://github.com/robertovit/tyonhaku-dashboard) · [demo](https://robertovit.github.io/tyonhaku-dashboard/) | A gamified job-search tracker: levels, achievements, statistics and charts. An installable PWA that saves job ads straight from the Android share menu. | React, TypeScript, visx, Cloudflare Pages + D1 |
+| [**siivoushommat-demo**](https://github.com/robertovit/siivoushommat-demo) · [demo](https://robertovit.github.io/siivoushommat-demo/) | A work planner for stairwell cleaning that I built for my own job and use daily. It suggests the day's route and schedule from timed work logs. | React, TypeScript, MapLibre, IndexedDB |
+| [**padel-clash**](https://github.com/robertovit/padel-clash) · [play](https://robertovit.github.io/padel-clash/) | A playable prototype of a tactical card game. The game engine is separate from the UI, balance is measured with simulations, and every design decision is documented with its reasoning. | React, TypeScript, Vitest, Playwright |
 
-## Miten teen
+The project READMEs are in Finnish; the apps' UI text is Finnish except for padel-clash.
 
-Teen projektini tekoälyavusteisesti Claude Coden kanssa. Minä määrittelen tavoitteet, teen suunnittelupäätökset ja tarkistan tulokset, ja agentti toteuttaa koodin. Työ pysyy hallinnassa, kun sen ympärillä on oikeat käytännöt: pysyvä projektimuisti (`CLAUDE.md` ja `docs/`), kirjatut päätökset, testit ennen jokaista committia ja mittaaminen arvaamisen sijaan.
+## How I work
 
-## Työkalut
+I build my projects with AI assistance (Claude Code). I set the goals, make the design decisions and check the results; the agent writes the code. What keeps this manageable: persistent project memory (`CLAUDE.md` and `docs/`), documented decisions, tests before every commit, and measuring instead of guessing.
 
-TypeScript, React, Node.js, Python, SQL, Docker, Git ja Power BI.
+## Tools
 
-Portfolio ja UX-työni: [roopepihlainen.fi](https://roopepihlainen.fi) · [LinkedIn](https://www.linkedin.com/in/roope-pihlainen/)
+TypeScript, React, Node.js, Python, SQL, Docker, Git and Power BI.
+
+Portfolio and UX work: [roopepihlainen.fi](https://roopepihlainen.fi) · [LinkedIn](https://www.linkedin.com/in/roope-pihlainen/)
